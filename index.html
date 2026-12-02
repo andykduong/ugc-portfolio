@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- ===== EDIT: META (title, description, social preview) ===== -->
+  <title>[Your Name] — UGC Creator for [Skincare &amp; Wellness] Brands</title>
+  <meta name="description" content="[Your Name] makes scroll-stopping UGC ads for [skincare &amp; wellness] brands: testimonials, unboxings, demos and hook variations. [150+] videos delivered. Booking for [Month].">
+  <meta name="theme-color" content="#F6F1EA">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="[Your Name] — UGC Creator for [Niche] Brands">
+  <meta property="og:description" content="Scroll-stopping UGC ads: testimonials, unboxings, demos and hook variations.">
+  <!-- og:image must be an ABSOLUTE URL. Replace [domain] once the site is live. -->
+  <meta property="og:image" content="https://[domain]/assets/img/og/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!-- Once you have a real hero poster, uncomment to speed up the first paint:
+  <link rel="preload" as="image" href="assets/posters/hero.webp" fetchpriority="high"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&amp;family=Figtree:wght@400;500;600;700&amp;family=Caveat:wght@600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/data/videos.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- FAQ structured data. Keep in sync with the FAQ section below. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "What's included in a video?", "acceptedAnswer": {"@type": "Answer", "text": "A 15–60s ad-ready edit in 9:16 with captions, music or trending audio if you want it, and the number of hooks in your package."}},
+      {"@type": "Question", "name": "Do you offer usage rights and whitelisting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Organic use is included for 30 days. Paid usage (30/60/90 days or perpetual) and whitelisting/Spark Ads are quoted per project."}},
+      {"@type": "Question", "name": "How many revisions are included?", "acceptedAnswer": {"@type": "Answer", "text": "1 round on Starter, 2 on Growth. Extra rounds are available at a small fee."}},
+      {"@type": "Question", "name": "What's your turnaround? Do you offer rush?", "acceptedAnswer": {"@type": "Answer", "text": "5–7 business days after the product arrives. Rush delivery in 48–72h is available."}},
+      {"@type": "Question", "name": "Do I need to send the product?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. If it's easier, I can buy it and you reimburse me with the first invoice."}},
+      {"@type": "Question", "name": "Do you write the scripts?", "acceptedAnswer": {"@type": "Answer", "text": "I can write them, or I can work from yours. Either way, you approve the concept before I film."}},
+      {"@type": "Question", "name": "Can you film in a specific setting, or with a partner, kids, or a pet?", "acceptedAnswer": {"@type": "Answer", "text": "Bathroom, kitchen, gym, car and outdoors are all available. Ask about anything else."}},
+      {"@type": "Question", "name": "Do you post on your own accounts?", "acceptedAnswer": {"@type": "Answer", "text": "No. UGC is delivered to you to post or run as ads. Posting to my audience is a separate influencer fee."}},
+      {"@type": "Question", "name": "What file formats do you deliver?", "acceptedAnswer": {"@type": "Answer", "text": "MP4 (H.264) in 9:16, plus 1:1, 4:5 or 16:9 on request, with raw footage if it's included."}},
+      {"@type": "Question", "name": "Do you sign NDAs or exclusivity agreements?", "acceptedAnswer": {"@type": "Answer", "text": "Yes to NDAs. Exclusivity is possible and priced by category and duration."}},
+      {"@type": "Question", "name": "What are your payment terms?", "acceptedAnswer": {"@type": "Answer", "text": "50% upfront, 50% on delivery, via invoice or PayPal."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite (Lucide-style, 24px grid, 2px stroke). Use: <svg class="icon"><use href="#i-play"/></svg> -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect fill="currentColor" x="6" y="4" width="4" height="16" rx="1"/><rect fill="currentColor" x="14" y="4" width="4" height="16" rx="1"/></symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.4 18.4a9 9 0 0 0 0-12.8"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10M7 17 17 7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+      <symbol id="i-trending" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+      <symbol id="i-languages" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M21 5h-4"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 11"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+      <symbol id="i-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18M17 3v18M3 7.5h4M3 12h18M3 16.5h4M17 7.5h4M17 16.5h4"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></symbol>
+      <symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+      <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></symbol>
+      <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></symbol>
+      <!-- Social glyphs (simplified single-color marks) -->
+      <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.3V6.6a4.5 4.5 0 0 1-4.4-4.6z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8A26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15l5.2-3L10 9z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================================================================
+       0. STICKY NAV
+       ================================================================ -->
+  <header class="nav" id="top">
+    <div class="container--wide nav__inner">
+      <a class="wordmark" href="#top" aria-label="[Your Name], back to top">
+        <span class="ph">[Your Name]</span><span class="rec-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Main">
+        <ul>
+          <li><a class="nav__link" href="#work">Work</a></li>
+          <li><a class="nav__link" href="#results">Results</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__right">
+        <!-- ===== EDIT: AVAILABILITY MONTH (also in hero, contact, footer) ===== -->
+        <p class="badge badge--avail nav__avail"><span class="live-dot" aria-hidden="true"></span>Booking for <span class="ph">[January]</span></p>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contact">
+          <span class="cta-long">Work With Me</span><span class="cta-short">Hire me</span>
+          <svg class="icon btn__arrow nav__cta-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+          <li><a href="#work"><span class="mobile-menu__tc">00:05</span>Work</a></li>
+          <li><a href="#results"><span class="mobile-menu__tc">00:15</span>Results</a></li>
+          <li><a href="#about"><span class="mobile-menu__tc">00:25</span>About</a></li>
+          <li><a href="#services"><span class="mobile-menu__tc">00:30</span>Services</a></li>
+          <li><a href="#faq"><span class="mobile-menu__tc">00:55</span>FAQ</a></li>
+          <li><a href="#contact"><span class="mobile-menu__tc">01:00</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a class="link" href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a>
+        <a class="btn btn--secondary" href="assets/docs/media-kit.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download media kit
+        </a>
+        <ul class="socials">
+          <li><a class="social" href="#" aria-label="TikTok (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="Instagram (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="YouTube (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="LinkedIn (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="top-sentinel" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================================================================
+         1. HERO   ===== EDIT: HERO COPY =====
+         ================================================================ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container--wide hero__grid">
+
+        <div class="hero__side">
+          <p class="badge badge--avail hero__badge"><span class="live-dot" aria-hidden="true"></span>Booking <span class="hide-mobile">projects </span>for <span class="ph">[January]</span></p>
+          <ul class="hero__stickers" aria-label="Niches">
+            <li class="sticker" style="--i:0"><span class="ph">[Skincare]</span></li>
+            <li class="sticker" style="--i:1"><span class="ph">[Wellness]</span></li>
+            <li class="sticker" style="--i:2"><span class="ph">[Home]</span></li>
+            <li class="sticker" style="--i:3"><span class="ph">[Pets]</span></li>
+          </ul>
+          <p class="hero__microstat" aria-hidden="true"><span class="hero__microstat-num"><span class="ph">[150+]</span></span><span>videos delivered</span></p>
+        </div>
+
+        <p class="eyebrow hero__eyebrow">UGC creator · <span class="ph">[Austin, TX]</span></p>
+
+        <h1 class="hero__title" id="hero-title">UGC ads for <span class="ph">[skincare &amp; wellness]</span> brands that <span class="marker">stop the scroll.</span></h1>
+
+        <p class="hero__fit"><span class="ph">[20s]</span> · <span class="ph">[Based in Austin, TX]</span> · <span class="ph">[English &amp; Spanish]</span> · <span class="ph">[Ships US-wide]</span></p>
+
+        <div class="hero__ctas">
+          <a class="btn btn--primary btn--lg" href="#contact">Work With Me <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn--secondary btn--lg" href="#work">See My Work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+        </div>
+
+        <p class="hero__kit"><a class="link" href="assets/docs/media-kit.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download media kit (PDF, 1 page)</a></p>
+
+        <p class="hero__proof"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Trusted by <span class="ph">[25+]</span> brands · <span class="ph">[150+]</span> videos delivered</span></p>
+
+        <div class="hero__media">
+          <div class="fan fan--left" aria-hidden="true"><div class="fan__art" style="background:var(--grad-2)"></div></div>
+          <div class="fan fan--right" aria-hidden="true"><div class="fan__art" style="background:var(--grad-3)"></div></div>
+          <div class="vf">
+            <div class="vf__b" aria-hidden="true"></div>
+            <!-- The hero video is built by js/main.js from FEATURED.hero in assets/data/videos.js -->
+            <div class="phone" id="hero-phone" data-placeholder>
+              <span class="phone__island" aria-hidden="true"></span>
+              <div class="phone__screen" id="hero-screen">
+                <div class="ph-art" style="background:var(--grad-1)" role="img" aria-label="Placeholder for the hero video">
+                  <span class="ph-art__frame"></span>
+                  <span class="ph-art__caption">My skin was SO dull until…</span>
+                  <span class="ph-art__rail"><i></i><i></i><i></i></span>
+                  <span class="ph-art__label">Placeholder video<br><code>hero-loop.mp4</code></span>
+                </div>
+              </div>
+              <p class="rec" aria-hidden="true"><span class="rec-dot"></span><span id="hero-rec-time">REC</span></p>
+              <button class="phone__pause" id="hero-pause" type="button" aria-label="Pause preview" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+              </button>
+              <button class="pill-btn phone__sound" id="hero-sound" type="button" aria-label="Watch with sound">
+                <svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg><span class="phone__sound-label">Watch with sound</span>
+              </button>
+            </div>
+          </div>
+          <p class="annot" aria-hidden="true">hook rate <span class="ph">[42%]</span>
+            <svg class="annot__arrow" viewBox="0 0 80 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8c18 0 40 6 62 24"/><path d="M56 30l10 2-2-10"/></svg>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. STATS   ===== EDIT: STATS =====
+         Only use numbers you can back up. data-count = final number,
+         data-decimals = digits after the point. Items without data-count don't animate.
+         ================================================================ -->
+    <section class="stats" id="stats" aria-label="At a glance">
+      <div class="container">
+        <dl class="stats__list" data-reveal-stagger>
+          <div class="stat" data-reveal>
+            <dt>videos delivered</dt>
+            <dd class="stat__num"><span class="visually-hidden">150+</span><span class="ph" aria-hidden="true"><span class="stat__val" data-count="150" data-decimals="0">150</span><span class="stat__suf">+</span></span></dd>
+          </div>
+          <div class="stat" data-reveal>
+            <dt>brands worked with</dt>
+            <dd class="stat__num"><span class="visually-hidden">30+</span><span class="ph" aria-hidden="true"><span class="stat__val" data-count="30" data-decimals="0">30</span><span class="stat__suf">+</span></span></dd>
+          </div>
+          <div class="stat" data-reveal>
+            <dt>views on paid &amp; organic</dt>
+            <dd class="stat__num"><span class="visually-hidden">12M+</span><span class="ph" aria-hidden="true"><span class="stat__val" data-count="12" data-decimals="0">12</span><span class="stat__suf">M+</span></span></dd>
+          </div>
+          <div class="stat" data-reveal>
+            <dt>best ROAS (brand-reported)</dt>
+            <dd class="stat__num"><span class="visually-hidden">3.2×</span><span class="ph" aria-hidden="true"><span class="stat__val" data-count="3.2" data-decimals="1">3.2</span><span class="stat__suf">×</span></span></dd>
+          </div>
+          <div class="stat stat--wide" data-reveal>
+            <dt>turnaround after product arrives</dt>
+            <dd class="stat__num"><span class="ph">[5–7]</span> <span class="stat__unit">days</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. LOGOS   ===== EDIT: BRAND LOGOS =====
+         Real brands only, with permission. Replace each <li> with
+         <li><img src="assets/img/logos/brand-01.svg" alt="Brand name" height="36"></li>
+         Fewer than 4 real brands? Delete the .marquee and un-comment the fallback line.
+         ================================================================ -->
+    <section class="logos" id="logos" aria-labelledby="logos-title">
+      <div class="container">
+        <h2 class="eyebrow eyebrow--muted logos__title" id="logos-title">Brands I've created for</h2>
+      </div>
+      <div class="marquee" id="marquee">
+        <div class="marquee__track">
+          <ul class="marquee__list">
+            <li class="logo-ph" data-placeholder>Glowbase Skin<sup>Placeholder</sup></li>
+            <li class="logo-ph" data-placeholder>Oat &amp; Ember<sup>Placeholder</sup></li>
+            <li class="logo-ph" data-placeholder>Pawsome Pantry<sup>Placeholder</sup></li>
+            <li class="logo-ph" data-placeholder>Lumen Home<sup>Placeholder</sup></li>
+            <li class="logo-ph" data-placeholder>Greenday Gummies<sup>Placeholder</sup></li>
+            <li class="logo-ph" data-placeholder>Tidepool Bath<sup>Placeholder</sup></li>
+            <li class="logo-box" data-placeholder>[Brand Logo 7]</li>
+            <li class="logo-box" data-placeholder>[Brand Logo 8]</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Fallback for fewer than 4 brands:
+      <p class="logos__fallback">Created for brands in <span class="pill">skincare</span>, <span class="pill">supplements</span> &amp; <span class="pill">home goods</span>.</p>
+      -->
+    </section>
+
+    <!-- ================================================================
+         4. HOOKS REEL (dark band)   ===== EDIT: HOOKS =====
+         The video itself is set in FEATURED.hooks (assets/data/videos.js).
+         ================================================================ -->
+    <section class="hooks band--ink" id="hooks" aria-labelledby="hooks-title">
+      <div class="container hooks__grid">
+        <div class="hooks__head sh" data-reveal>
+          <p class="eyebrow">00:03 · Hooks</p>
+          <h2 id="hooks-title">I write the <span class="marker">first 3 seconds</span> first.</h2>
+          <p class="lead"><span class="ph">[12]</span> hooks in <span class="ph">[30]</span> seconds. Every package includes <span class="ph">[3]</span> hook variations so you can A/B test what stops your audience. <span class="swipe-hint" aria-hidden="true">Swipe →</span></p>
+        </div>
+
+        <div class="hooks__media" data-reveal="scale">
+          <div class="reel" id="hooks-reel" data-placeholder>
+            <div class="reel__screen" id="hooks-screen">
+              <div class="ph-art ph-art--reel" style="background:var(--grad-6)" role="img" aria-label="Placeholder for the hooks reel">
+                <span class="ph-art__frame"></span>
+                <span class="reel__cycle" aria-hidden="true">
+                  <span class="caption reel__cap">Why is nobody talking about this serum?</span>
+                  <span class="caption reel__cap">Stop scrolling if your skin looks tired by 3pm.</span>
+                  <span class="caption reel__cap">I wasted $200 on moisturizers before this.</span>
+                  <span class="caption reel__cap">Okay… I did NOT expect that.</span>
+                  <span class="caption reel__cap">*the satisfying click of the pump*</span>
+                  <span class="caption reel__cap">Don't buy this. Unless…</span>
+                </span>
+                <span class="ph-art__label">[PLACEHOLDER VIDEO: <code>hooks-reel.mp4</code>]</span>
+              </div>
+            </div>
+            <p class="reel__counter" id="hooks-counter" hidden>HOOK <span id="hooks-counter-num">01</span> / <span id="hooks-counter-total">12</span></p>
+            <button class="pill-btn reel__sound" id="hooks-sound" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Watch with sound
+            </button>
+          </div>
+        </div>
+
+        <ul class="hooks-list" data-reveal-stagger aria-label="Hook examples">
+          <li class="hook" data-reveal><span class="hook__label">Question</span><span class="caption">Why is nobody talking about this serum?</span></li>
+          <li class="hook" data-reveal><span class="hook__label">Stop-scroll</span><span class="caption">Stop scrolling if your skin looks tired by 3pm.</span></li>
+          <li class="hook" data-reveal><span class="hook__label">Problem</span><span class="caption">I wasted $200 on moisturizers before this.</span></li>
+          <li class="hook" data-reveal><span class="hook__label">Reaction</span><span class="caption">Okay… I did NOT expect that.</span></li>
+          <li class="hook" data-reveal><span class="hook__label">ASMR</span><span class="caption">*the satisfying click of the pump*</span></li>
+          <li class="hook" data-reveal><span class="hook__label">Pattern interrupt</span><span class="caption">Don't buy this. Unless…</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. THE WORK (video grid). Cards are generated from assets/data/videos.js
+         ================================================================ -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="container--wide">
+        <div class="sh" data-reveal>
+          <p class="eyebrow">00:05 · The work</p>
+          <h2 id="work-title">Real ads. <span class="marker">Real hooks.</span></h2>
+          <p class="lead">Filter by the kind of video you need. Tap any video to watch with sound.</p>
+        </div>
+
+        <div class="chips" id="work-chips" role="group" aria-label="Filter videos by type"></div>
+        <p class="visually-hidden" id="work-status" aria-live="polite"></p>
+
+        <div class="vgrid" id="work-grid"></div>
+
+        <div class="work__more">
+          <button class="btn btn--secondary" id="work-more" type="button" hidden>
+            <span id="work-more-label">Show all videos</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+          </button>
+        </div>
+
+        <noscript>
+          <p>Full videos (JavaScript is off):</p>
+          <ul class="noscript-list">
+            <li><a href="assets/video/full/v01.mp4">v01: Vitamin C Serum (testimonial)</a></li>
+            <li><a href="assets/video/full/v02.mp4">v02: Greens Powder Starter Kit (unboxing)</a></li>
+            <li><a href="assets/video/full/v03.mp4">v03: Cordless Mini Vacuum (demo)</a></li>
+            <li><a href="assets/video/full/v04.mp4">v04: SPF Tinted Moisturizer (GRWM)</a></li>
+            <li><a href="assets/video/full/v05.mp4">v05: Overnight Lip Mask (before / after)</a></li>
+            <li><a href="assets/video/full/v06.mp4">v06: Slow-Feeder Dog Bowl (voiceover)</a></li>
+          </ul>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. RESULTS / CASE STUDIES   ===== EDIT: CASE STUDIES =====
+         data-video-id = the id in assets/data/videos.js the thumbnail opens.
+         ================================================================ -->
+    <section class="results band--sand" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <div class="sh" data-reveal>
+          <p class="eyebrow">00:15 · Results</p>
+          <h2 id="results-title">Content that <span class="marker">moves numbers.</span></h2>
+          <p class="lead">A few campaigns, the brief, what I made, and what happened.</p>
+        </div>
+
+        <div class="cases" data-reveal-stagger>
+          <!-- Case 01 -->
+          <article class="case card" data-reveal data-placeholder>
+            <header class="case__head">
+              <p class="case__no">Case 01</p>
+              <span class="tag tag--outline">Brand-reported</span>
+            </header>
+            <div class="case__id">
+              <button class="case__thumb" type="button" data-video-id="v07" aria-label="Play the case 01 ad" style="background:var(--grad-1)">
+                <span class="case__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+              </button>
+              <div>
+                <h3 class="case__title"><span class="ph">[DTC supplement brand]</span></h3>
+                <p class="case__tags"><span class="tag tag--outline">Testimonial</span> <span class="tag tag--outline">TikTok</span></p>
+              </div>
+            </div>
+            <p class="case__hero"><span class="case__hero-num"><span class="ph">[2.4×]</span></span><span class="case__hero-label">ROAS</span></p>
+            <dl class="case__metrics">
+              <div><dt>CTR</dt><dd><span class="case__m"><span class="ph">[1.9%]</span></span><span class="case__cmp">vs <span class="ph">[0.8%]</span> account avg</span></dd></div>
+              <div><dt>CPA</dt><dd><span class="case__m"><span class="ph">[−32%]</span></span></dd></div>
+            </dl>
+            <div class="beats-wrap">
+              <ol class="beats" aria-label="Structure: Hook 0–3s, Problem 3–8s, Demo 8–18s, Proof 18–24s, CTA 24–27s.">
+                <li style="flex:3" title="Hook 0–3s"><span class="beats__label">Hook</span></li>
+                <li style="flex:5" title="Problem 3–8s"><span class="beats__label">Problem</span></li>
+                <li style="flex:10" title="Demo 8–18s"><span class="beats__label">Demo</span></li>
+                <li style="flex:6" title="Proof 18–24s"><span class="beats__label">Proof</span></li>
+                <li style="flex:3" title="CTA 24–27s"><span class="beats__label">CTA</span></li>
+              </ol>
+            </div>
+            <dl class="case__dl">
+              <div><dt>Brief</dt><dd><span class="ph">[Launch a new gummy SKU to women 25–40 on TikTok.]</span></dd></div>
+              <div><dt>Made</dt><dd><span class="ph">[3 testimonial videos × 5 hooks + raw footage]</span></dd></div>
+            </dl>
+            <div class="case__foot">
+              <button class="btn btn--ghost" type="button" data-video-id="v07">Watch the ad <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+            </div>
+          </article>
+
+          <!-- Case 02 -->
+          <article class="case card" data-reveal data-placeholder>
+            <header class="case__head">
+              <p class="case__no">Case 02</p>
+              <span class="tag tag--outline">TikTok Ads Manager</span>
+            </header>
+            <div class="case__id">
+              <button class="case__thumb" type="button" data-video-id="v01" aria-label="Play the case 02 ad" style="background:var(--grad-3)">
+                <span class="case__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+              </button>
+              <div>
+                <h3 class="case__title"><span class="ph">[Clean skincare brand]</span></h3>
+                <p class="case__tags"><span class="tag tag--outline">GRWM</span> <span class="tag tag--outline">Meta + TikTok</span></p>
+              </div>
+            </div>
+            <p class="case__hero"><span class="case__hero-num"><span class="ph">[38%]</span></span><span class="case__hero-label">Hook rate</span></p>
+            <dl class="case__metrics">
+              <div><dt>Views via Spark Ads</dt><dd><span class="case__m"><span class="ph">[1.2M]</span></span></dd></div>
+              <div><dt>CTR</dt><dd><span class="case__m"><span class="ph">[2.1%]</span></span></dd></div>
+            </dl>
+            <div class="beats-wrap">
+              <ol class="beats" aria-label="Structure: Hook 0–3s, Problem 3–7s, Demo 7–20s, Proof 20–26s, CTA 26–30s.">
+                <li style="flex:3" title="Hook 0–3s"><span class="beats__label">Hook</span></li>
+                <li style="flex:4" title="Problem 3–7s"><span class="beats__label">Problem</span></li>
+                <li style="flex:13" title="Demo 7–20s"><span class="beats__label">Demo</span></li>
+                <li style="flex:6" title="Proof 20–26s"><span class="beats__label">Proof</span></li>
+                <li style="flex:4" title="CTA 26–30s"><span class="beats__label">CTA</span></li>
+              </ol>
+            </div>
+            <dl class="case__dl">
+              <div><dt>Brief</dt><dd><span class="ph">[Drive trial of a vitamin C serum on Meta + TikTok.]</span></dd></div>
+              <div><dt>Made</dt><dd><span class="ph">[2 GRWM + 1 before/after, 3 hooks each]</span></dd></div>
+            </dl>
+            <div class="case__foot">
+              <button class="btn btn--ghost" type="button" data-video-id="v01">Watch the ad <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+            </div>
+          </article>
+
+          <!-- Case 03: "creative approach" variant (no metrics yet) -->
+          <article class="case card case--approach" data-reveal data-placeholder>
+            <header class="case__head">
+              <p class="case__no">Case 03</p>
+              <span class="tag tag--outline">Spec / concept</span>
+            </header>
+            <div class="case__id">
+              <button class="case__thumb" type="button" data-video-id="v14" aria-label="Play the case 03 ad" style="background:var(--grad-4)">
+                <span class="case__play" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+              </button>
+              <div>
+                <h3 class="case__title"><span class="ph">[Pet wellness brand · Spec]</span></h3>
+                <p class="case__tags"><span class="tag tag--outline">Testimonial</span> <span class="tag tag--butter">Spec</span></p>
+              </div>
+            </div>
+            <p class="case__hero case__hero--approach"><span class="case__hero-label">Creative approach</span></p>
+            <div class="beats-wrap">
+              <ol class="beats beats--lg" aria-hidden="true">
+                <li style="flex:3"></li><li style="flex:4"></li><li style="flex:8"></li><li style="flex:5"></li><li style="flex:3"></li>
+              </ol>
+              <ol class="beats-explain">
+                <li><strong>Hook:</strong> <span class="ph">[dog hiding under the bed on fireworks night.]</span></li>
+                <li><strong>Problem:</strong> <span class="ph">["We tried everything."]</span></li>
+                <li><strong>Demo:</strong> <span class="ph">[chew + 20-minute time-lapse.]</span></li>
+                <li><strong>Proof:</strong> <span class="ph">[calm dog, ingredient callout.]</span></li>
+                <li><strong>CTA:</strong> <span class="ph">["Link's in the comments."]</span></li>
+              </ol>
+            </div>
+            <dl class="case__dl">
+              <div><dt>Brief</dt><dd><span class="ph">[Show a calming chew working on a real anxious dog.]</span></dd></div>
+            </dl>
+            <div class="case__foot">
+              <button class="btn btn--ghost" type="button" data-video-id="v14">Watch the ad <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <p class="footnote">Metrics are brand-reported or from TikTok/Meta Ads Manager. Screenshots available on request.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. TESTIMONIALS   ===== EDIT: TESTIMONIALS =====
+         REAL testimonials only, with the client's permission. Never invent quotes.
+         The quotes below are sample copy that MUST be replaced or removed.
+         ================================================================ -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="sh" data-reveal>
+          <p class="eyebrow">00:20 · Kind words</p>
+          <h2 id="testimonials-title">What brands say <span class="marker">after the files land.</span></h2>
+        </div>
+
+        <div class="tgrid" data-reveal-stagger>
+          <figure class="tcard card" data-reveal data-placeholder>
+            <figcaption class="tcard__head">
+              <span class="avatar" style="background:var(--grad-1)" aria-hidden="true">NS</span>
+              <span class="tcard__who"><span class="tcard__name"><span class="ph">[Name Surname]</span></span><span class="tcard__role"><span class="ph">[Growth Lead, DTC Skincare Brand]</span></span></span>
+              <span class="tcard__via">via email</span>
+            </figcaption>
+            <p class="tcard__tape">Sample quote · replace with a real one</p>
+            <blockquote class="tcard__quote"><p>“Delivered ahead of schedule and <mark>the hooks outperformed our in-house creative</mark> in the first week.”</p></blockquote>
+            <p class="tcard__project">Project: <span class="ph">[3 testimonial ads + 9 hooks]</span></p>
+          </figure>
+
+          <figure class="tcard card" data-reveal data-placeholder>
+            <figcaption class="tcard__head">
+              <span class="avatar" style="background:var(--grad-4)" aria-hidden="true">NM</span>
+              <span class="tcard__who"><span class="tcard__name"><span class="ph">[Name]</span></span><span class="tcard__role"><span class="ph">[Creator Partnerships Manager, Wellness Brand]</span></span></span>
+              <span class="tcard__via">via Slack</span>
+            </figcaption>
+            <p class="tcard__tape">Sample quote · replace with a real one</p>
+            <blockquote class="tcard__quote"><p>“<span class="ph">[Your Name]</span> nailed the brief on the first pass. <mark>Zero revisions</mark>, and the raw footage was a gift for our editors.”</p></blockquote>
+            <p class="tcard__project">Project: <span class="ph">[5 UGC videos]</span></p>
+          </figure>
+
+          <figure class="tcard card" data-reveal data-placeholder>
+            <figcaption class="tcard__head">
+              <span class="avatar" style="background:var(--grad-5)" aria-hidden="true">NM</span>
+              <span class="tcard__who"><span class="tcard__name"><span class="ph">[Name]</span></span><span class="tcard__role"><span class="ph">[Founder, Pet Brand]</span></span></span>
+              <span class="tcard__via">via DM</span>
+            </figcaption>
+            <p class="tcard__tape">Sample quote · replace with a real one</p>
+            <blockquote class="tcard__quote"><p>“Fast replies, clear timelines, and content that actually sounds like our customers. <mark>Already booked her again.</mark>”</p></blockquote>
+            <p class="tcard__project">Project: <span class="ph">[Monthly retainer]</span></p>
+          </figure>
+        </div>
+        <p class="swipe-hint swipe-hint--light" aria-hidden="true">Swipe →</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         8. ABOUT   ===== EDIT: ABOUT =====
+         Replace the .img-ph blocks with:
+         <img class="about__headshot" src="assets/img/creator/headshot.webp" srcset="assets/img/creator/headshot-800.webp 800w, assets/img/creator/headshot.webp 1200w" sizes="(min-width:1024px) 460px, 78vw" width="1200" height="1500" alt="[Your Name] smiling in her bathroom filming setup" loading="lazy" decoding="async">
+         ================================================================ -->
+    <section class="about band--sand" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__photo" data-reveal="scale">
+          <div class="about__headshot img-ph" role="img" aria-label="Placeholder for the headshot" data-placeholder>
+            <svg class="icon img-ph__icon" aria-hidden="true"><use href="#i-user"/></svg>
+            <span class="img-ph__tape">[PLACEHOLDER IMAGE: headshot, 4:5, 1200×1500]</span>
+          </div>
+          <div class="about__polaroid">
+            <div class="img-ph img-ph--sq" role="img" aria-label="Placeholder for a photo of the filming setup" data-placeholder>
+              <svg class="icon img-ph__icon" aria-hidden="true"><use href="#i-camera"/></svg>
+              <span class="img-ph__tape">[SETUP 1:1]</span>
+            </div>
+          </div>
+          <p class="about__sticker" aria-hidden="true">hi, I'm <span class="ph">[Name]</span>!</p>
+        </div>
+
+        <div class="about__text">
+          <div class="sh" data-reveal>
+            <p class="eyebrow">00:25 · About</p>
+            <h2 id="about-title">Your customer's <span class="marker">honest friend,</span> on camera.</h2>
+          </div>
+          <p class="about__bio" data-reveal>Hi, I'm <span class="ph">[Name]</span>! I'm a <span class="ph">[20-something skincare nerd and dog mom]</span> in <span class="ph">[Austin, TX]</span>. I've made <span class="ph">[150+]</span> videos for <span class="ph">[skincare, wellness and home]</span> brands, and I make content that feels like a recommendation from a friend, not an ad. I script around one clear problem, film in real spaces, and edit for the first 3 seconds.</p>
+
+          <dl class="facts" data-reveal>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>Age range</dt><dd><span class="ph">[25–34]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-map-pin"/></svg></span>Location</dt><dd><span class="ph">[Austin, TX]</span> · ships <span class="ph">[US-wide]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-languages"/></svg></span>Languages</dt><dd><span class="ph">[English (native), Spanish (fluent)]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-sparkles"/></svg></span>Niches</dt><dd><span class="ph">[Skincare, wellness, home, pets]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>Lifestyle</dt><dd><span class="ph">[Dog owner · gym-goer · homeowner]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-video"/></svg></span>On camera</dt><dd><span class="ph">[Face-to-camera, voiceover, hands-only, ASMR]</span></dd></div>
+            <div class="fact"><dt><span class="fact__icon" aria-hidden="true"><svg class="icon"><use href="#i-home"/></svg></span>Settings</dt><dd><span class="ph">[Bathroom, kitchen, home office, gym, car, outdoors]</span></dd></div>
+          </dl>
+
+          <div class="about__row" data-reveal>
+            <p class="eyebrow eyebrow--muted">Setup</p>
+            <ul class="pill-list">
+              <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><span class="ph">[iPhone 16 Pro · 4K]</span></li>
+              <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><span class="ph">[Ring light + softbox]</span></li>
+              <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span class="ph">[Lav mic]</span></li>
+              <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg><span class="ph">[CapCut / Premiere]</span></li>
+            </ul>
+          </div>
+          <div class="about__row" data-reveal>
+            <p class="eyebrow eyebrow--muted">Fun facts</p>
+            <ul class="pill-list">
+              <li class="sticker sticker--static" style="--rot:-2deg"><span class="ph">[Has tested 60+ sunscreens]</span></li>
+              <li class="sticker sticker--static" style="--rot:2deg"><span class="ph">[Dog co-star: Biscuit]</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         9. SERVICES & PACKAGES   ===== EDIT: SERVICES & PRICES =====
+         ================================================================ -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="sh" data-reveal>
+          <p class="eyebrow">00:30 · Services</p>
+          <h2 id="services-title">Everything you need to <span class="marker">test and scale.</span></h2>
+        </div>
+
+        <ul class="svc-list" data-reveal-stagger>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-video"/></svg></span><div><h3 class="svc__title">UGC videos</h3><p>15–60s, ad-ready, captioned, with music or trending audio on request.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span><div><h3 class="svc__title">Hook variations</h3><p>Alternative first 3 seconds for A/B testing.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-film"/></svg></span><div><h3 class="svc__title">Raw footage</h3><p>Unedited clips for your editors.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-image"/></svg></span><div><h3 class="svc__title">Photo content</h3><p>Lifestyle product shots and unboxing stills.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-pen"/></svg></span><div><h3 class="svc__title">Scripting &amp; strategy</h3><p>Concepts and scripts written by me.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-mic"/></svg></span><div><h3 class="svc__title">Voiceover / faceless</h3><p>Hands-only, product-only, or VO content.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span><div><h3 class="svc__title">Paid usage rights</h3><p>Run content as ads: 30, 60, 90 days or perpetual.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-megaphone"/></svg></span><div><h3 class="svc__title">Whitelisting / Spark Ads</h3><p>Run ads through my account. Priced by duration.</p></div></li>
+          <li class="svc" data-reveal><span class="icon-circle" aria-hidden="true"><svg class="icon"><use href="#i-scissors"/></svg></span><div><h3 class="svc__title">Editing only</h3><p>Send me your footage, get ad-ready cuts back.</p></div></li>
+        </ul>
+
+        <h3 class="eyebrow eyebrow--muted packages__title">Packages</h3>
+        <div class="packages" data-reveal-stagger>
+          <article class="pkg card" data-reveal>
+            <h3 class="pkg__name">Starter</h3>
+            <p class="pkg__for">Test one idea</p>
+            <p class="pkg__price"><span class="pkg__from">Starting at</span><span class="pkg__num"><span class="ph">[$XXX]</span></span></p>
+            <ul class="pkg__list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>1 video</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>1 hook</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>1 round of revisions</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>30-day organic rights</li>
+            </ul>
+            <ul class="pkg__meta">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span><span class="ph">[5–7 business days]</span> after product arrives</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>1 revision round</li>
+            </ul>
+            <a class="btn btn--secondary btn--block pkg__cta" href="#contact" data-package="Starter">Choose Starter</a>
+          </article>
+
+          <article class="pkg pkg--featured band--ink card" data-reveal>
+            <p class="pkg__badge">Most popular</p>
+            <h3 class="pkg__name">Growth</h3>
+            <p class="pkg__for">For brands A/B testing creative</p>
+            <p class="pkg__price"><span class="pkg__from">Starting at</span><span class="pkg__num"><span class="ph">[$XXX]</span></span></p>
+            <ul class="pkg__list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>3 videos</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>3 hooks each</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Raw footage</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2 rounds of revisions</li>
+            </ul>
+            <ul class="pkg__meta">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span><span class="ph">[5–7 business days]</span> after product arrives</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg>2 revision rounds</li>
+            </ul>
+            <a class="btn btn--primary btn--block pkg__cta" href="#contact" data-package="Growth">Choose Growth</a>
+          </article>
+
+          <article class="pkg card" data-reveal>
+            <h3 class="pkg__name">Scale / Custom</h3>
+            <p class="pkg__for">Retainers &amp; bulk orders</p>
+            <p class="pkg__price"><span class="pkg__from">Pricing</span><span class="pkg__num pkg__num--talk">Let's talk</span></p>
+            <ul class="pkg__list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>5+ videos per month</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Scripting &amp; strategy</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Usage rights &amp; whitelisting</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Priority booking</li>
+            </ul>
+            <ul class="pkg__meta">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Custom timeline</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Rights quoted per project</li>
+            </ul>
+            <a class="btn btn--secondary btn--block pkg__cta" href="#contact" data-package="Scale / Custom">Let's talk</a>
+          </article>
+        </div>
+
+        <div class="addons" data-reveal>
+          <p class="eyebrow eyebrow--muted">Add-ons</p>
+          <ul class="pill-list">
+            <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Extra hook · from <span class="ph">[$XX]</span></span></li>
+            <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Raw footage · from <span class="ph">[$XX]</span></span></li>
+            <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Rush delivery (48–72h) · <span class="ph">[+XX%]</span></span></li>
+            <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Usage rights extension</li>
+            <li class="pill"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Whitelisting / Spark Ads</li>
+          </ul>
+        </div>
+
+        <ul class="notes" data-reveal>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Custom quotes for usage rights, whitelisting &amp; retainers.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg>Product shipped to me, or I buy it and you reimburse.</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg><span class="ph">[50% upfront via invoice or PayPal.]</span></li>
+        </ul>
+
+        <p class="center"><a class="btn btn--ghost" href="mailto:hello@yourname.com?subject=Rate%20card%20request">Get the full rate card <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         10. PROCESS   ===== EDIT: PROCESS =====
+         ================================================================ -->
+    <section class="process band--sand" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="sh" data-reveal>
+          <p class="eyebrow">00:45 · Process</p>
+          <h2 id="process-title">From brief to <span class="marker">files in your inbox.</span></h2>
+        </div>
+
+        <ol class="steps" data-reveal data-reveal-stagger>
+          <li class="step" data-reveal><span class="step__num" aria-hidden="true">1</span><p class="step__day">Day 0</p><h3 class="step__title">Inquiry &amp; brief</h3><p class="step__text">You share the product, goals, audience and must-say points. Or I send you a short brief form.</p></li>
+          <li class="step" data-reveal><span class="step__num" aria-hidden="true">2</span><p class="step__day">Day 1–2</p><h3 class="step__title">Concept &amp; script</h3><p class="step__text">I send hook ideas and a script outline for approval within <span class="ph">[48h]</span>.</p></li>
+          <li class="step" data-reveal><span class="step__num" aria-hidden="true">3</span><p class="step__day">Day 2–5</p><h3 class="step__title">Product delivery</h3><p class="step__text">You ship the product, or I buy it and you reimburse.</p></li>
+          <li class="step" data-reveal><span class="step__num" aria-hidden="true">4</span><p class="step__day">+2–4 days</p><h3 class="step__title">Filming &amp; editing</h3><p class="step__text">Ad-native edit with captions and hook variations.</p></li>
+          <li class="step" data-reveal><span class="step__num" aria-hidden="true">5</span><p class="step__day">+1–2 days</p><h3 class="step__title">Review &amp; revisions</h3><p class="step__text"><span class="ph">[1–2]</span> rounds included.</p></li>
+          <li class="step step--final" data-reveal><span class="step__num" aria-hidden="true">6</span><p class="step__day">Done</p><h3 class="step__title">Delivery</h3><p class="step__text">Final files via Google Drive or Frame.io in 9:16 (plus 1:1 and 4:5 on request).</p></li>
+        </ol>
+
+        <p class="process__total" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Typically <span class="ph">[7–10]</span> days from product arrival to final files.</span></p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         11. FAQ   ===== EDIT: FAQ (also update the JSON-LD in <head>) =====
+         ================================================================ -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="faq__side">
+          <div class="sh" data-reveal>
+            <p class="eyebrow">00:55 · FAQ</p>
+            <h2 id="faq-title">Quick <span class="marker">answers.</span></h2>
+          </div>
+          <p class="faq__still">Still curious?<br><a class="link" href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a></p>
+          <a class="btn btn--primary" href="#contact">Work With Me <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+
+        <div class="faq__list" data-reveal>
+          <details class="faq"><summary>What's included in a video?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>A <span class="ph">[15–60s]</span> ad-ready edit in 9:16 with captions, music or trending audio if you want it, and the number of hooks in your package.</p></div></details>
+          <details class="faq"><summary>Do you offer usage rights and whitelisting?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Yes. Organic use is included for <span class="ph">[30 days]</span>. Paid usage (30/60/90 days or perpetual) and whitelisting/Spark Ads are quoted per project.</p></div></details>
+          <details class="faq"><summary>How many revisions are included?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p><span class="ph">[1]</span> round on Starter, <span class="ph">[2]</span> on Growth. Extra rounds are available at a small fee.</p></div></details>
+          <details class="faq"><summary>What's your turnaround? Do you offer rush?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p><span class="ph">[5–7 business days]</span> after the product arrives. Rush delivery in <span class="ph">[48–72h]</span> is available for <span class="ph">[+XX%]</span>.</p></div></details>
+          <details class="faq"><summary>Do I need to send the product?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Usually, yes. If it's easier, I can buy it and you reimburse me with the first invoice.</p></div></details>
+          <details class="faq"><summary>Do you write the scripts?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>I can write them, or I can work from yours. Either way, you approve the concept before I film.</p></div></details>
+          <details class="faq"><summary>Can you film in a specific setting, or with a partner, kids, or a pet?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p><span class="ph">[Bathroom, kitchen, gym, car and outdoors are all available. My dog is very available.]</span> Ask about anything else.</p></div></details>
+          <details class="faq"><summary>Do you post on your own accounts?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>No. UGC is delivered to you to post or run as ads. Posting to my audience is a separate influencer fee.</p></div></details>
+          <details class="faq"><summary>What file formats do you deliver?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>MP4 (H.264) in 9:16, plus 1:1, 4:5 or 16:9 on request, with raw footage if it's included.</p></div></details>
+          <details class="faq"><summary>Do you sign NDAs or exclusivity agreements?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p>Yes to NDAs. Exclusivity is possible and priced by category and duration.</p></div></details>
+          <details class="faq"><summary>What are your payment terms?<span class="faq__icon" aria-hidden="true"></span></summary><div class="faq__a"><p><span class="ph">[50% upfront, 50% on delivery, via invoice or PayPal.]</span></p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         12. CONTACT (dark band)   ===== EDIT: CONTACT =====
+         1) Replace [PLACEHOLDER_FORM_ID] in the form action with your Formspree ID.
+         2) Replace hello@yourname.com everywhere (also data-fallback-email on the form).
+         3) Replace the booking link and social URLs.
+         ================================================================ -->
+    <section class="contact band--ink" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__side">
+          <div class="sh" data-reveal>
+            <p class="eyebrow">01:00 · Let's talk</p>
+            <h2 class="contact__title" id="contact-title">Let's make content your customers <span class="marker">stop scrolling for.</span></h2>
+            <p class="lead">Tell me about your product. I reply within 24 hours.</p>
+          </div>
+          <p class="badge badge--avail badge--on-ink"><span class="live-dot" aria-hidden="true"></span>Booking projects for <span class="ph">[January]</span></p>
+
+          <div class="email-block">
+            <p class="eyebrow eyebrow--muted">Prefer email?</p>
+            <div class="email-block__row">
+              <a class="email-block__link" href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a>
+              <button class="icon-btn" id="copy-email" type="button" aria-label="Copy email address" data-email="hello@yourname.com">
+                <svg class="icon copy-email__copy" aria-hidden="true"><use href="#i-copy"/></svg>
+                <svg class="icon copy-email__check" aria-hidden="true"><use href="#i-check"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" data-reveal>
+          <form class="form" id="contact-form" action="https://formspree.io/f/[PLACEHOLDER_FORM_ID]" method="POST" novalidate data-fallback-email="hello@yourname.com">
+            <div class="form__fields">
+              <div class="field">
+                <label class="field__label" for="f-name">Name<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <input class="input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field__error" id="f-name-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Please add your name.</span></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-email">Email<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <input class="input" id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+                <p class="field__error" id="f-email-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Please enter a valid email, like name@brand.com.</span></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-brand">Brand / company<span class="req" aria-hidden="true">*</span><span class="visually-hidden"> (required)</span></label>
+                <input class="input" id="f-brand" name="brand" type="text" autocomplete="organization" required aria-describedby="f-brand-err">
+                <p class="field__error" id="f-brand-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Which brand is this for?</span></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-url">Website or product link</label>
+                <input class="input" id="f-url" name="website" type="url" autocomplete="url" placeholder="https://" aria-describedby="f-url-err">
+                <p class="field__error" id="f-url-err" hidden><svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg><span>Please enter a full link, starting with https://</span></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-budget">Budget</label>
+                <select class="select" id="f-budget" name="budget">
+                  <option value="">Select…</option>
+                  <option>Under $500</option>
+                  <option>$500–1k</option>
+                  <option>$1k–3k</option>
+                  <option>$3k+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="f-timeline">Timeline</label>
+                <select class="select" id="f-timeline" name="timeline">
+                  <option value="">Select…</option>
+                  <option>ASAP (rush)</option>
+                  <option>Within 2 weeks</option>
+                  <option>This month</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
+              <fieldset class="field field--full">
+                <legend class="field__label">Content needed</legend>
+                <div class="check-chips">
+                  <label class="check-chip"><input type="checkbox" name="content" value="Videos"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Videos</label>
+                  <label class="check-chip"><input type="checkbox" name="content" value="Hook variations"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Hook variations</label>
+                  <label class="check-chip"><input type="checkbox" name="content" value="Photos"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Photos</label>
+                  <label class="check-chip"><input type="checkbox" name="content" value="Usage rights"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Usage rights</label>
+                  <label class="check-chip"><input type="checkbox" name="content" value="Whitelisting / Spark Ads"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Whitelisting / Spark Ads</label>
+                  <label class="check-chip"><input type="checkbox" name="content" value="Raw footage"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Raw footage</label>
+                </div>
+              </fieldset>
+              <div class="field field--full">
+                <label class="field__label" for="f-message">Message</label>
+                <textarea class="textarea" id="f-message" name="message" rows="5" placeholder="Product, goal, audience, any must-say points…"></textarea>
+              </div>
+              <!-- Honeypot (spam trap). Leave empty. -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="visually-hidden" aria-hidden="true">
+              <input type="hidden" name="_subject" value="New inquiry from the portfolio site">
+
+              <div class="field--full form__submit">
+                <p class="form__summary" id="form-summary" role="alert" hidden></p>
+                <div class="form__error" id="form-error" role="alert" hidden>
+                  <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+                  <p id="form-error-text">Something went wrong. Email me directly at <a href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a>.</p>
+                </div>
+                <button class="btn btn--primary btn--lg btn--block" id="form-submit" type="submit">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span class="form__submit-label">Send inquiry</span>
+                  <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                </button>
+                <p class="form__privacy">I'll only use your details to reply. Prefer email? <a href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a></p>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <svg class="form-success__check" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26"/><path d="M17 29l7 7 15-16"/></svg>
+            <h3>Thanks! I'll reply within 24 hours.</h3>
+            <p><a class="link" href="#hooks">In the meantime, watch my hooks reel →</a></p>
+          </div>
+        </div>
+
+        <div class="contact__actions">
+          <a class="btn btn--secondary" href="#" target="_blank" rel="noopener" data-placeholder>Book a 15-min call <span class="ph">[Cal.com URL]</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="btn btn--secondary" href="assets/docs/media-kit.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Media kit (PDF, 1 page)</a>
+          <ul class="socials">
+            <li><a class="social" href="#" aria-label="TikTok (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+            <li><a class="social" href="#" aria-label="Instagram (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            <li><a class="social" href="#" aria-label="YouTube (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+            <li><a class="social" href="#" aria-label="LinkedIn (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       13. FOOTER   ===== EDIT: FOOTER =====
+       ================================================================ -->
+  <footer class="footer band--ink">
+    <div class="container">
+      <div class="footer__top">
+        <a class="wordmark" href="#top"><span class="ph">[Your Name]</span><span class="rec-dot" aria-hidden="true"></span></a>
+        <nav aria-label="Footer">
+          <ul class="footer__links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <ul class="socials">
+          <li><a class="social" href="#" aria-label="TikTok (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="Instagram (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="YouTube (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+          <li><a class="social" href="#" aria-label="LinkedIn (placeholder link)" data-placeholder><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        </ul>
+      </div>
+      <p class="footer__info">
+        <a href="mailto:hello@yourname.com"><span class="ph">[hello@yourname.com]</span></a>
+        <span aria-hidden="true">·</span>
+        <a href="assets/docs/media-kit.pdf" download>Media kit (PDF)</a>
+        <span aria-hidden="true">·</span>
+        <span><span class="live-dot" aria-hidden="true"></span> Booking for <span class="ph">[Month]</span></span>
+      </p>
+    </div>
+    <p class="footer__mega" aria-hidden="true" data-placeholder>[YOUR NAME]</p>
+    <div class="container footer__bottom">
+      <p>© <span id="footer-year">2026</span> <span class="ph">[Your Name]</span> · UGC creator · Form submissions handled by Formspree.</p>
+      <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       LIGHTBOX (filled by js/main.js)
+       ================================================================ -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <div class="lb">
+      <div class="lb__top">
+        <button class="lb__btn lb__close" id="lb-close" type="button" aria-label="Close video">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+        <p class="lb__counter" id="lb-counter" aria-live="polite"></p>
+        <div class="lb__nav">
+          <button class="lb__btn lb__prev" id="lb-prev" type="button" aria-label="Previous video"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+          <button class="lb__btn lb__next" id="lb-next" type="button" aria-label="Next video"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+        </div>
+      </div>
+      <div class="lb__body">
+        <div class="lb__stage" id="lb-stage"></div>
+        <aside class="lb__info" id="lb-info" aria-label="Video details">
+          <div class="lb__sheet-head">
+            <h2 class="lb__title" id="lb-title">Video</h2>
+            <button class="lb__sheet-toggle" id="lb-sheet-toggle" type="button" aria-expanded="false" aria-controls="lb-details">
+              Details <svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg>
+            </button>
+          </div>
+          <div class="lb__details" id="lb-details">
+            <p class="lb__tags" id="lb-tags"></p>
+            <p class="lb__meta" id="lb-meta"></p>
+            <p class="lb__spec" id="lb-spec" hidden>Spec / concept: made for a product I bought, not a paid client project.</p>
+            <dl class="lb__brief" id="lb-brief"></dl>
+            <dl class="lb__metrics" id="lb-metrics"></dl>
+            <p class="lb__source" id="lb-source"></p>
+            <button class="btn btn--primary btn--block" id="lb-cta" type="button">Want something like this? <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <a class="btn btn--ghost lb__link" id="lb-link" href="#" target="_blank" rel="noopener" hidden>View on TikTok <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
