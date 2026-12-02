@@ -1,3 +1,7 @@
 .claude/
 .DS_Store
 Thumbs.db
+
+# Original full-size videos (too big for the site; compressed copies live in assets/video/web)
+assets/video/full/*
+!assets/video/full/.gitkeep
