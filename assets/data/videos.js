@@ -13,6 +13,13 @@ window.VIDEOS = [
     poster: "assets/posters/higgsfield.jpg"
   },
   {
+    title: "AI explainer video",
+    category: "AI / Software",
+    hook: "“How is this even legal?”",
+    src: "assets/video/web/higgsfield_v2.mp4",
+    poster: "assets/posters/higgsfield_v2.jpg"
+  },
+  {
     title: "AI coloring page app",
     category: "AI / Software",
     hook: "“Day 1 of buying my parents a…”",
