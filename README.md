@@ -52,10 +52,9 @@ ffmpeg -ss 1.5 -i assets/video/full/MyVideo.mp4 -frames:v 1 -vf scale=540:-2 -q:
 
 4. Commit and push.
 
-## Still to fill in
+## Contact
 
-- Contact email in `index.html` (search for `hello@example.com`, it appears twice).
-- TikTok / Instagram profile links in `index.html` (search for `tiktok.com` and `instagram.com`).
+The contact email (`andyduong.ugc@gmail.com`) is in the Contact section of `index.html`. There are no social links yet; add a `<div class="socials">` with links under the email button if you want them later (styles already exist).
 
 ## Planning docs
 
