@@ -1,4 +1,4 @@
-# Andy — UGC Portfolio
+# Kim — UGC Portfolio
 
 A one-page portfolio for brands reviewing my UGC work. Live at
 **https://kimbizugc.github.io/ugc-portfolio/**
