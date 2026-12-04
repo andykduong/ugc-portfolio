@@ -54,7 +54,7 @@ ffmpeg -ss 1.5 -i assets/video/full/MyVideo.mp4 -frames:v 1 -vf scale=540:-2 -q:
 
 ## Contact
 
-The contact email (`andyduong.ugc@gmail.com`) is in the Contact section of `index.html`. There are no social links yet; add a `<div class="socials">` with links under the email button if you want them later (styles already exist).
+The contact email (`kimbiz.ugc@gmail.com`) is in the Contact section of `index.html`. There are no social links yet; add a `<div class="socials">` with links under the email button if you want them later (styles already exist).
 
 ## Planning docs
 
