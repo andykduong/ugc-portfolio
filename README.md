@@ -1,7 +1,7 @@
 # Andy — UGC Portfolio
 
 A one-page portfolio for brands reviewing my UGC work. Live at
-**https://andykduong.github.io/ugc-portfolio/**
+**https://kimbizugc.github.io/ugc-portfolio/**
 
 Plain HTML/CSS/JS, no build step. GitHub Pages serves `main` from the repo root, so every push to `main` goes live in about a minute.
 
